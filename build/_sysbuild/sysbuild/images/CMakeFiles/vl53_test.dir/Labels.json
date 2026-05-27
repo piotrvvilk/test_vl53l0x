@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test-complete.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-build.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-configure.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-download.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-install.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-mkdir.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-patch.rule"
+		},
+		{
+			"file" : "D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vl53_test"
+		],
+		"name" : "vl53_test"
+	}
+}

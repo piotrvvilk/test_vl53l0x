@@ -1,0 +1,13 @@
+# Target labels
+ vl53_test
+# Source files and their labels
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/CMakeFiles/vl53_test-complete.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-build.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-configure.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-download.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-install.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-mkdir.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-patch.rule
+D:/WorkspaceNordic/vl53_test/build/_sysbuild/sysbuild/images/vl53_test-prefix/src/vl53_test-stamp/vl53_test-update.rule

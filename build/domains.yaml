@@ -1,0 +1,7 @@
+default: vl53_test
+build_dir: D:/WorkspaceNordic/vl53_test/build
+domains:
+  - name: vl53_test
+    build_dir: D:/WorkspaceNordic/vl53_test/build/vl53_test
+flash_order:
+  - vl53_test
